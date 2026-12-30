@@ -85,20 +85,16 @@
       <AssemblyReference>System.CodeDom</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1839.3333333333333,1251.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1537.3333333333333,1251.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="scg:List(x:String)" Name="SpainCities">
         <Variable.Default>
-          <VisualBasicValue x:TypeArguments="scg:List(x:String)" ExpressionText="new List(of String) from{&quot;MADRID&quot;,&quot;valencia&quot;,&quot;BARCELONA&quot;}" />
+          <VisualBasicValue x:TypeArguments="scg:List(x:String)" ExpressionText="new List(of String) from{&quot;MADRID&quot;,&quot;italy&quot;,&quot;BARCELONA&quot;}" />
         </Variable.Default>
       </Variable>
       <Variable x:TypeArguments="scg:List(x:String)" Name="UKCities" />
       <Variable x:TypeArguments="scg:List(x:String)" Name="AllCities" />
-      <Variable x:TypeArguments="scg:List(x:String)" Name="AllCitiesTitleCase">
-        <Variable.Default>
-          <VisualBasicValue x:TypeArguments="scg:List(x:String)" ExpressionText="new List(of String)" />
-        </Variable.Default>
-      </Variable>
+      <Variable x:TypeArguments="scg:List(x:String)" Default="[new List(of String)]" Name="AllCitiesTitleCase" />
       <Variable x:TypeArguments="x:String" Name="TitleCaseTemp" />
       <Variable x:TypeArguments="x:String" Name="TitleCase" />
     </Sequence.Variables>
